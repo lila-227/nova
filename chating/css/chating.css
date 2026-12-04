@@ -1,0 +1,185 @@
+/*------------------------------login chat page--------------------------*/
+.login-body{
+    justify-content: center;
+    align-items: center;
+}
+.login-container{
+    margin: 19rem auto 0;
+    background-color: #182933;
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    width: 320px;
+    max-width: 90%;
+    text-align: center;
+}
+.login-container input{
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    font-size: 16px;
+    background-color: #243e4d;
+    color: aliceblue;
+    border:1px solid #1a2a36;
+    border-radius: 6px;
+}
+.login-container button{
+    display: inline-block;
+    background: #466662be;
+    color: #C0BAB3;
+    border-radius: 30px;
+    padding: 1rem 2rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+.login-container button:hover{
+    background:#466662be;
+    color: #e6ddd2;
+    border-radius: 30px;
+}
+/*------------------------------end login chat page--------------------------*/
+/*------------------------------chat page--------------------------*/
+.chat-container{
+    max-width: 700px;
+    margin: 20px auto;
+    margin-top: 70px;
+    background-color: #182933;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgb(0 ,0 ,0 , 0.5);
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+}
+.chat-header{
+    background-color: #243e4d;
+    color: #ffffff;
+    padding: 15px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #243e4d;;
+}
+.chat-messages{
+   flex: 1;
+   padding: 15px;
+   overflow-y: auto;
+   background-color: #182933;
+}
+.message{
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    max-width: 80%;
+    font-size: 15px;
+    line-height: 1.4;
+}
+.message.me{
+    background-color: #466662be;
+    color: #e6ddd2;
+    align-self: flex-end;
+    text-align: right;
+    margin-left: auto;
+    border-radius: 12px 12px 0 12px;
+}
+.message.other{
+    background-color: #243e4d;
+    color: #e6ddd2;
+    align-self: flex-start;
+    text-align: left;
+    margin-right: auto;
+    border-radius: 12px 12px 12px 0;
+}
+.message.system{
+    text-align: center;
+    font-style: italic;
+    color: #8b949e;
+}
+.chat-input{
+    display: flex;
+    border-top: 1px solid #243e4dc0;
+    padding: 10px;
+    background-color: #243e4d;
+}
+.chat-input input{
+   flex: 1;
+   padding: 10px;
+   font-size: 16px;
+   background-color: #182933;
+   color: #ffffff;
+   border: 1px solid #243e4dc0;
+   border-radius: 8px;
+   margin-left: 10px;
+}
+/*------------------------------end chat page--------------------------*/
+/* ------------------------------------------Media queries---------------------------------------- */
+/* ------------------------------------------Media queries tablets (chat)---------------------------------------- */
+@media screen and (max-width: 1024px){
+    .login-container{
+        margin-top: 10rem;
+    }
+    .login-body .coursess{
+        margin-top: 6rem;   
+    }
+    .chat-container{
+        width: 90%;
+        margin: 5rem auto 1.5rem;
+        height: 80vh;
+    }
+    .message{
+        max-width: 85%;
+        overflow-wrap: anywhere;   
+    }
+}
+/* ------------------------------------------End Media queries tablets (chat)---------------------------------------- */
+/* ------------------------------------------Media queries phone (chat)---------------------------------------- */
+@media screen and (max-width: 600px){
+    .login-container{
+        margin-top: 7rem;
+        padding: 25px 18px;
+        width: 92%;
+    }
+    .login-body .coursess{
+        margin-top: 3rem;
+    }
+    .chat-container{
+        width: 96%;
+        margin: 5rem auto 1rem;
+        height: calc(100vh - 7rem);
+        height: calc(100dvh - 7rem);   
+        border-radius: 6px;
+    }
+    .chat-header{
+        padding: 10px;
+        font-size: 16px;
+    }
+    .chat-header .logout-btn{
+        padding: 0.4rem 1.2rem;
+        font-size: 0.9rem;
+    }
+    .chat-messages{
+        padding: 10px;
+    }
+    .message{
+        max-width: 90%;
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+    .chat-input{
+        padding: 8px;
+    }
+    .chat-input input{
+        padding: 8px;
+        margin-left: 8px;
+        min-width: 0;       
+    }
+    .chat-input .send-btn{
+        padding: 0.5rem 1.1rem;
+        font-size: 0.9rem;
+        flex-shrink: 0;
+    }
+}
+/* ------------------------------------------End Media queries phone (chat)---------------------------------------- */
+/* ------------------------------------------End Media queries---------------------------------------- */
