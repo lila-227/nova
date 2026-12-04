@@ -42,6 +42,5 @@ io.on("connection", socket => {
     });
 });
 
-http.listen(4500, () => {
-    console.log('chat is on port 4500');
-});
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Server running on ${PORT}`));
