@@ -28,16 +28,13 @@ closeBtn.addEventListener('click' , closeNav)
 // categories
 function startApp() {
 
-const container   = document.querySelector(".courses__container");
+const container = document.querySelector(".courses__container");
+if (!container) return;
+
 const searchInput = document.getElementById("search");
 const nameInput   = document.getElementById("inputproduct");
 const addBtn      = document.getElementById("addbtn");
-const CHAT_LINK = container.dataset.chatLink || null;
-
-if (!container) {
-  console.warn("script.js: لم يتم العثور على العنصر .courses__container في هذه الصفحة");
-  return;
-}
+const CHAT_LINK   = container.dataset.chatLink || null;
 
 const STORAGE_KEY  = "courses-data:" + location.pathname;
 const DEFAULT_IMG  = "imgs/default.jpg";   
